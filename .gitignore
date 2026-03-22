@@ -1,0 +1,8 @@
+/.vs/
+/bin/
+/obj/
+/properties/
+pruebatecnica.http
+appsettings.json
+dotnet-tools.json
+
